@@ -1,0 +1,7 @@
+{
+  "name": "InvestWise IPO Tracker",
+  "description": "A comprehensive real-time dashboard for tracking Indian IPOs (Mainboard & SME) featuring live data via Google Search grounding, financial analysis, and expert insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
